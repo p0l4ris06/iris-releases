@@ -176,8 +176,8 @@ Do not run the Windows uninstaller with the `--delete-app-data` option unless yo
 
 ## Privacy
 
-- **Your memory stays on your computer.** IRIS Memory has no account and sends no usage or crash data.
-- **IRIS Memory only goes online when you choose Help → Check for updates….** That sends one request to GitHub for the list of IRIS Memory releases, and nothing about you or your memory. IRIS Memory never checks in the background.
+- **Your memory is stored on your computer, and IRIS Memory doesn't upload it.** IRIS Memory has no account and sends no usage or crash data.
+- **IRIS Memory only goes online when you choose Help → Check for updates….** That asks GitHub for the list of IRIS Memory releases. Nothing from your memory is sent. Like any website, GitHub sees your internet (IP) address. IRIS Memory never checks in the background.
 - **If you connect an AI tool** (see [Connect an AI tool](#connect-an-ai-tool)), that tool can search your memory and, only if you chose **Search and remember**, save notes to it. Whatever the tool reads from your memory is sent to that tool's provider under your own account with them, like anything else you share in a conversation. IRIS Memory itself sends nothing to them.
 
 ## Known limits
@@ -192,8 +192,10 @@ We aim for IRIS Memory to meet WCAG 2.2 AA. If anything does not work with your 
 
 For any problem, choose **Help → Copy diagnostics** (Alt+H, then D, on Windows and Linux). If IRIS Memory cannot start, the error screen has a **Copy diagnostics** button. It puts a short text on your clipboard; nothing is sent. **Help → What to send us…** says what else to write.
 
+**This is true from 0.2.0-beta.2.** Older versions copy more: folder paths, usually with your user name; error texts that can contain words from your notes; and, in 0.2.0-beta.1, the names of concepts you approved or rejected. Install the newest version first, or don't post that text.
+
 - **It holds:** the versions of IRIS Memory and its parts and of your operating system type; the state of the memory engine, including where your memory folder and the program are; the result of the app's check of its own files; and recent log lines.
 - **It removes:** your home folder, and your user name in most places (both shown as `<home>`), and any log line that is not on a fixed list of known messages (shown as `[line removed]`). It does not contain your notes, search words, concept names or reviews.
 - **What can still show:** folder names in those file paths, for example if your memory or the program is outside your home folder. If a folder name contains your user name as part of a longer word, or your user name is a single letter, it can stay.
 
-**Read the text before you post it: issues on iris-releases are public, and anyone can read them.** Never attach your memory file (`iris.db`) or your backups. **Help → About IRIS Memory → Copy these details** copies just the versions, your operating system type and where your memory folder is, with your home folder shown as `<home>`.
+**Read the text before you post it: issues on iris-releases are public, and anyone can read them.** Never attach your memory file (`iris.db`) or your backups. **Help → About IRIS Memory → Copy these details** copies just the versions, your operating system type and where your memory folder is, with your home folder shown as `<home>`. Before 0.2.0-beta.2 it shows the full folder path, usually with your user name: delete that line before you post it.
